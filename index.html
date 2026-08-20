@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zen Barbershop | Περιστέρι</title>
+    <style>
+        /* Μηδενισμός περιθωρίων & Βασικές ρυθμίσεις */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        /* Σκούρο Πράσινο Φόντο */
+        body {
+            background-color: #0d2818;
+            color: #ffffff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        /* Κεντρικό Κοντέινερ */
+        .container {
+            width: 100%;
+            max-width: 480px;
+            text-align: center;
+        }
+
+        /* Τίτλος & Διεύθυνση */
+        .header {
+            margin-bottom: 30px;
+        }
+
+        .header h1 {
+            font-size: 2.5rem;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: #e0e1dd;
+            margin-bottom: 5px;
+        }
+
+        .header p {
+            font-size: 0.95rem;
+            color: #a3b18a;
+            letter-spacing: 1px;
+        }
+
+        /* Λίστα Κουμπιών */
+        .links-container {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        /* Στυλ Κουμπιών */
+        .btn {
+            display: block;
+            width: 100%;
+            padding: 16px 20px;
+            background-color: #1b4332;
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 1.05rem;
+            font-weight: 600;
+            border-radius: 10px;
+            border: 1px solid #2d6a4f;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+        }
+
+        /* Εφέ όταν περνάει το ποντίκι (Hover) */
+        .btn:hover {
+            background-color: #2d6a4f;
+            border-color: #52b788;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.4);
+        }
+
+        /* Εφέ κατά το πάτημα */
+        .btn:active {
+            transform: translateY(0);
+        }
+
+        /* Υποσέλιδο */
+        .footer {
+            margin-top: 40px;
+            font-size: 0.8rem;
+            color: #74c69d;
+            opacity: 0.7;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Κεντρική Επικεφαλίδα -->
+        <div class="header">
+            <h1>ZEN BARBERSHOP</h1>
+            <p>Πελασγίας 30, Περιστέρι</p>
+        </div>
+
+        <!-- Κουμπιά Επικοινωνίας & Links -->
+        <div class="links-container">
+            
+            <!-- Κουμπί Google Review -->
+            <a href="https://search.google.com/local/writereview?placeid=ChIJs0sB7t-joRQRsOpyquSkmWE" 
+               target="_blank" 
+               rel="noopener noreferrer" 
+               class="btn">
+               ⭐ Αξιολογήστε μας στο Google
+            </a>
+
+            <!-- Κουμπί Instagram -->
+            <a href="https://www.instagram.com/barber__zen?igsh=MWR0bnl1OGMzbmVvaQ==&igsi=MWR0bnl1OGMzbmVvaQ==" 
+               target="_blank" 
+               rel="noopener noreferrer" 
+               class="btn">
+               📸 Βρείτε μας στο Instagram
+            </a>
+
+            <!-- Κουμπί Google Maps -->
+            <a href="https://maps.google.com/?q=Πελασγίας+30,+Περιστέρι" 
+               target="_blank" 
+               rel="noopener noreferrer" 
+               class="btn">
+               📍 Τοποθεσία στο Google Maps
+            </a>
+
+            <!-- 4ο Κουμπί (Τηλέφωνο - Προαιρετικό) -->
+            <a href="tel:" class="btn">
+               📞 Καλέστε μας
+            </a>
+
+        </div>
+
+        <div class="footer">
+            &copy; Zen Barbershop. All rights reserved.
+        </div>
+    </div>
+
+</body>
+</html>
